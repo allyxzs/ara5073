@@ -1,0 +1,10 @@
+name: ara5073
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Graphic Novels Guide — Interactive graphic novels guide with educational guidance, myths and truths and FAQs (ARA 5073, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5073:
+    main: src/main.cr
